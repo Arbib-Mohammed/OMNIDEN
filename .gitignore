@@ -32,3 +32,5 @@ desktop.ini
 # 4. DOCKER
 .docker-workspace
 docker-compose.override.yml
+@apis.txt
+apis.txt

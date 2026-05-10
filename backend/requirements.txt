@@ -4,3 +4,5 @@ pydantic
 pydantic-settings
 celery
 redis
+httpx
+google-genai
